@@ -8,13 +8,13 @@ NEXUS-9 is an interactive adventure game focused on exploration, puzzle solving,
 
 ---
 
-##🎯 General Objective
+## 🎯 General Objective
 
 To develop an interactive game that provides a progressive and engaging gameplay experience through exploration, puzzle solving, object interaction, inventory management, and level progression.The system is designed to maintain the player's progress and ensure that each level is completed according to the conditions established by the game's logic.
 
 ---
 
-##📍 Scope
+## 📍 Scope
 
 The game will allow:
 
@@ -44,7 +44,7 @@ The game will allow:
 
 ---
 
-##🧠 Development Methodology
+## 🧠 Development Methodology
 
 The project is developed using the **Scrum** methodology, organizing the work into Sprints and user stories.
 
@@ -58,7 +58,7 @@ The project is developed using the **Scrum** methodology, organizing the work in
 
 ---
 
-##🎮 Level Progression
+## 🎮 Level Progression
 
 The progression system follows a predefined sequence in which completing a level and obtaining its corresponding key allows the player to continue to the next area.
 
@@ -79,7 +79,7 @@ Level 4
 </code></pre>
 ---
 
-##🖥️ Level 3 — The Servers
+## 🖥️ Level 3 — The Servers
 
 - The third level focuses on restoring the NEXUS-9 server system.
 
@@ -97,7 +97,7 @@ Level 4
 
 ---
 
-##👥 Project Roles
+## 👥 Project Roles
 |Name |Roles |User|
 |---------------------|---------------|--------------------------|
 |Michael Isaza|Full-stack |<a href="https://github.com" style="text-decoration: none;"></a>|
@@ -109,7 +109,7 @@ Level 4
 
 ---
 
-##🔗 Important Links
+## 🔗 Important Links
 
 - 📂 Repository
 - 📋 Project Board
@@ -117,6 +117,6 @@ Level 4
 
 ---
 
-##📌 Project Status
+## 📌 Project Status
  In development.The project is currently focused on the implementation of the game's levels, gameplay mechanics, user stories, puzzle systems, inventory management, and progression logic.
 
