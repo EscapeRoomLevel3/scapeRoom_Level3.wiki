@@ -21,7 +21,7 @@ The game will allow:
 
 - Exploration of different environments and game levels.
 
-- Interaction with objects and elements within each scenario.
+- Interaction with objects and elements with in each scenario.
 
 - Collection and management of key items.
 
