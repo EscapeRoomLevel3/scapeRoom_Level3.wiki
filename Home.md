@@ -8,7 +8,7 @@ NEXUS-9 is an interactive adventure game focused on exploration, puzzle solving,
 
 ---
 
-## 🎯 General Objective
+##🎯 General Objective
 
 To develop an interactive game that provides a progressive and engaging gameplay experience through exploration, puzzle solving, object interaction, inventory management, and level progression.The system is designed to maintain the player's progress and ensure that each level is completed according to the conditions established by the game's logic.
 
@@ -108,6 +108,12 @@ Name | Role
 
 ##🔗 Important Links
 
-📂 Repository</p></li><li><p>📋 Project Board</p></li><li><p>📚 Project Wiki</p></li></ul><hr><h2>📌 Project Status</h2><p><strong>In development.</strong></p><p>The project is currently focused on the implementation of the game's levels, gameplay mechanics, user stories, puzzle systems, inventory management, and progression logic.</p><hr></body></html><!--EndFragment-->
-</body>
-</html>
+- 📂 Repository
+- 📋 Project Board
+- 📚 Project Wiki
+
+---
+
+##📌 Project Status
+ In development.The project is currently focused on the implementation of the game's levels, gameplay mechanics, user stories, puzzle systems, inventory management, and progression logic.
+
