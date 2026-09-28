@@ -104,6 +104,7 @@ Name | Role
 — | Design
 — | Documentation
 — | Testing
+
 ---
 
 ##🔗 Important Links
