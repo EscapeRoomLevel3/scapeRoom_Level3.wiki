@@ -54,7 +54,7 @@ The project is developed using the **Scrum** methodology, organizing the work in
 
 - 🟡 Sprint 2 – Level Development
 
-- 🟠 <strong>Sprint 3 – Integration and Testing
+- 🟠 Sprint 3 – Integration and Testing
 
 ---
 
@@ -82,6 +82,7 @@ Level 4
 ##🖥️ Level 3 — The Servers
 
 - The third level focuses on restoring the NEXUS-9 server system.
+
 - The player must:
 - Explore the server room.
 - Find the red, blue, and green cables.
@@ -97,13 +98,14 @@ Level 4
 ---
 
 ##👥 Project Roles
-Name | Role
--- | --
-— | Game Development
-— | Programming
-— | Design
-— | Documentation
-— | Testing
+|Name |Roles |User|
+|---------------------|---------------|--------------------------|
+|Michael Isaza|Full-stack |<a href="https://github.com" style="text-decoration: none;"></a>|
+|Santiago Galindo|Back-end |<a href="https://github.com/SANTIAGO-HERNANDEZ-1089" style="text-decoration: none;">@SANTIAGO-HERNANDEZ-1089</a>|
+|Cristians Marmolejo |Back-end |<a href="https://github.com/CristiansMarmolejo2412" style="text-decoration: none;">@CristiansMarmolejo2412</a>|
+|Samuel Leon|Analyst/Fronted|<a href="https://github.com/David-Leon1089" style="text-decoration: none;">@David-Leon1089</a>|
+
+
 
 ---
 
