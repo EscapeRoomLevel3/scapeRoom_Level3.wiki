@@ -113,7 +113,7 @@ The server shows *"SISTEMA RESTAURADO", the player receives **Key 3*, progress i
 
 - 📂 [Repository](https://github.com/EscapeRoomLevel3/scapeRoom_Level3)
 - 📋 [Project Board (Jira - SCAP)](https://juanmontoya8109.atlassian.net/browse/SCAP)
-- 📚 Project Wiki (https://github.com/EscapeRoomLevel3/scapeRoom_Level3.wiki.git)
+- 📚 [Project Wiki](https://github.com/EscapeRoomLevel3/scapeRoom_Level3/wiki)
 
 ---
 
