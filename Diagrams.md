@@ -41,7 +41,9 @@ Shows how the app is built and installed on Android and iOS devices, and where l
 
 *Owner: Santiago Galindo*
 
-<!-- Paste your image here -->
+<!-- 
+<img width="1774" height="887" alt="despliegue" src="https://github.com/user-attachments/assets/a4f5f89f-a5dc-4014-8cf2-9335ca11ba41" />
+ -->
 
 ---
 
