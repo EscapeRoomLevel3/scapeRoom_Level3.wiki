@@ -30,7 +30,7 @@ Shows the main classes of Level 3, their attributes, methods, and relationships.
 
 *Owner: Michael Isaza*
 
-<img width="600" src="https://github.com/user-attachments/assets/30b39412-ac7e-40d5-9824-34abc117529b" />
+<img width="900" src="https://github.com/user-attachments/assets/30b39412-ac7e-40d5-9824-34abc117529b" />
 
 
 ---
@@ -41,7 +41,7 @@ Shows how the app is built and installed on Android and iOS devices, and where l
 
 *Owner: Santiago Galindo*
 
-<img width="1774" height="887" alt="despliegue" src="https://github.com/user-attachments/assets/a4f5f89f-a5dc-4014-8cf2-9335ca11ba41" />
+<img width="900" height="600" alt="despliegue" src="https://github.com/user-attachments/assets/a4f5f89f-a5dc-4014-8cf2-9335ca11ba41" />
 
 ---
 
