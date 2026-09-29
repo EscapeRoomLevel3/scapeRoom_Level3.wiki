@@ -80,9 +80,9 @@ Level 4
 
 ## 🖥️ Level 3 — The Servers
 
-- The third level focuses on restoring the NEXUS-9 server system.
+The third level focuses on restoring the NEXUS-9 server system.
 
-- The player must:
+The player must:
 - Explore the server room.
 - Find the red, blue, and green cables.
 - Add the cables to the inventory.
@@ -117,5 +117,5 @@ Level 4
 ---
 
 ## 📌 Project Status
- In development.The project is currently focused on the implementation of the game's levels, gameplay mechanics, user stories, puzzle systems, inventory management, and progression logic.
+ In development.The project is currently focused on the implementation of the game's levels, gameplay mechanics, puzzle systems, inventory management, and progression logic.
 
