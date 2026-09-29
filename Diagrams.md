@@ -4,7 +4,7 @@ This page contains the technical diagrams for Level 3, covering the app's struct
 
 ---
 
-## General Architecture Diagram
+## 🏗️ General Architecture Diagram
 
 Shows the high-level layers of the Flutter app (Integration, UI, Game Logic, Persistence, Assets) and how they connect.
 
@@ -15,7 +15,7 @@ Shows the high-level layers of the Flutter app (Integration, UI, Game Logic, Per
 
 ---
 
-## Component Diagram
+## 🧩 Component Diagram
 
 Shows the main functional modules of the app and their interactions.
 
@@ -25,7 +25,7 @@ Shows the main functional modules of the app and their interactions.
 
 ---
 
-## Class Diagram
+## 📊 Class Diagram
 
 Shows the main classes of Level 3, their attributes, methods, and relationships.
 
@@ -36,7 +36,7 @@ Shows the main classes of Level 3, their attributes, methods, and relationships.
 
 ---
 
-## Deployment Diagram
+## 📊 Deployment Diagram
 
 Shows how the app is built and installed on Android and iOS devices, and where local data is stored.
 
@@ -46,7 +46,7 @@ Shows how the app is built and installed on Android and iOS devices, and where l
 
 ---
 
-## Activity Diagram
+## 🔄 Activity Diagram
 
 Shows the full player flow through Level 3, from entering the room to unlocking Level 4, including the retry loop.
 
