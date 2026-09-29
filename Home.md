@@ -5,7 +5,9 @@ Interactive Escape and Puzzle Adventure
 
 ## 📌 System Description
 
-NEXUS-9 is an interactive adventure game focused on exploration, puzzle solving, and progressive level-based gameplay.The player must escape from the NEXUS-9 facility by exploring different environments, interacting with objects, solving challenges, and obtaining keys required to unlock new areas.The game implements a progressive system in which each level introduces new challenges and mechanics while maintaining continuity throughout the player's journey.
+NEXUS-9 is an interactive escape-room adventure focused on exploration, puzzle solving, and progressive level-based gameplay. Luna, a female Jack Russell Terrier, wakes up in a secret laboratory that has entered emergency mode, and must escape by completing 6 sequential sectors, each unlocked by a key obtained in the previous one.
+
+This repository covers *Level 3 only*: restoring the facility's server system.
 
 ---
 
