@@ -1,6 +1,6 @@
-# Diagrams — Level 3: The Servers
+# 📌 Diagrams — Level 3: The Servers
 
-📌 This page contains the technical diagrams for Level 3, covering the app's structure, behavior, and deployment.
+This page contains the technical diagrams for Level 3, covering the app's structure, behavior, and deployment.
 
 ---
 
