@@ -30,7 +30,7 @@ Shows the main classes of Level 3, their attributes, methods, and relationships.
 
 *Owner: Michael Isaza*
 
-<img width="900" src="https://github.com/user-attachments/assets/30b39412-ac7e-40d5-9824-34abc117529b" />
+<img width="600" src="https://github.com/user-attachments/assets/30b39412-ac7e-40d5-9824-34abc117529b" />
 
 
 ---
