@@ -1,6 +1,6 @@
-# UH-004 Manage Cable Inventory
+# UH-004 Read the Riddle Note 
 
-| Identifier | HU-001 |
+| Identifier | HU-004 |
 |------|-------------------------------------------------------|
 |Name | Registration |
 |Description | As a patient, I want to register in the system to securely access the platform's services. |
