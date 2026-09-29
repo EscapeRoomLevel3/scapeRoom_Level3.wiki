@@ -10,7 +10,8 @@ Shows the high-level layers of the Flutter app (Integration, UI, Game Logic, Per
 
 *Owner: Samuel León*
 
-<!-- Paste your image here -->
+<img width="900" height="600" alt="arquitectura (2)" src="https://github.com/user-attachments/assets/6da25b8a-8156-47f4-9fbc-1aa551a4113a" />
+
 
 ---
 
@@ -51,4 +52,5 @@ Shows the full player flow through Level 3, from entering the room to unlocking 
 
 *Owner: Samuel León*
 
-<!-- Paste your image here -->
+ 
+<img width="458" height="788" alt="actividad" src="https://github.com/user-attachments/assets/8e7a92ba-4ed3-4e8d-bba4-6149c8732171" />
