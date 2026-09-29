@@ -3,7 +3,7 @@
 |ID|Name |Description|
 |--|-----|-----------|
 | <a href="https://github.com/EscapeRoomLevel3/scapeRoom_Level3/wiki/UH%E2%80%90001-Access-level-3">HU-01</a> | Access Level 3 | As a player, I want to access Level 3 after completing Level 2 and obtaining Key 2, so that I can continue the NEXUS-9 story correctly. |
-|<a href="https://github.com/ADSO005/NEXUS-9/wiki/9.002-UH%E2%80%9002-Explore-Server-Room">HU-02</a>|Explore Server Room| As a player, I want to explore the server room to find the elements required to restore the server connection.|
+|<a href="https://github.com/ADSO005/NEXUS-9/wiki/9.002-UH%E2%80%9002-Explore-Server-Room">HU-02</a>|Explore Server Room| Explore Server Room | As a player, I want to explore the server room to find the elements required to restore the server connection.|
 |<a href="https://github.com/ADSO005/NEXUS-9/wiki/9.003-UH%E2%80%9003-Collect-Cables">HU-03</a>|Collect Cables| As a player, I want to collect the red, blue, and green cables so that I can use them to repair the server.|
 |<a href="https://github.com/ADSO005/NEXUS-9/wiki/9.004-UH%E2%80%9004-Manage-Cable-Inventory">HU-04</a>|Manage Cable Inventory| As a player, I want to view the cables I have collected in my inventory so that I know which cables are available to repair the server.|
 |<a href="https://github.com/ADSO005/NEXUS-9/wiki/9.005-UH%E2%80%9005-Consult-Connection-Guide">HU-05</a>|Consult Connection Guide| As a player, I want to consult the connection guide so that I can identify where each cable must be connected.|
