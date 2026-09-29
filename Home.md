@@ -32,17 +32,9 @@ This level includes:
 
 ---
 
-## 🧠 Development Methodology
+## 🧠 Work Methodology
 
-The project is developed using the **Scrum** methodology, organizing the work into Sprints and user stories.
-
-- 🟢 Sprint 0 – Design and Modeling
-
-- 🔵 Sprint 1 – Core Gameplay
-
-- 🟡 Sprint 2 – Level Development
-
-- 🟠 Sprint 3 – Integration and Testing
+The team does not use formal Scrum sprints. Work is organized in Jira as *Epics* (Environment & Tools, Documentation & Diagrams, Development, Testing & Delivery) containing individual *Tasks*, each with an assignee and a reviewer. Task status is updated manually (To Do / In Progress / Done) as work progresses over the 5-day project timeline.
 
 ---
 
@@ -94,26 +86,39 @@ The server shows *"SISTEMA RESTAURADO", the player receives **Key 3*, progress i
 
 ---
 
-## 👥 Project Roles
-|Name |Roles |User|
-|---------------------|---------------|--------------------------|
-|Michael Isaza|Full-stack |<a href="https://github.com" style="text-decoration: none;"></a>|
-|Santiago Galindo|Back-end |<a href="https://github.com/SANTIAGO-HERNANDEZ-1089" style="text-decoration: none;">@SANTIAGO-HERNANDEZ-1089</a>|
-|Cristians Marmolejo |Back-end |<a href="https://github.com/CristiansMarmolejo2412" style="text-decoration: none;">@CristiansMarmolejo2412</a>|
-|Samuel Leon|Analyst/Fronted|<a href="https://github.com/David-Leon1089" style="text-decoration: none;">@David-Leon1089</a>|
+## 🛠️ Tech Stack
 
+- *Language / Framework:* Dart + Flutter
+- *State management:* Provider
+- *Local persistence:* shared_preferences (autosave + high score)
+- *Target platforms:* Android and iOS (mobile only, no web/desktop)
+- *Version control:* Git + GitHub (protected main, PR review required)
+- *Task tracking:* Jira (epics + tasks, no formal sprints)
+- *Diagrams:* draw.io
 
+---
+
+## 👥 Team
+
+| Name | Role | GitHub |
+|---|---|---|
+| Michael Isaza | Team Lead / Game Logic | [@MichaelIsaza](https://github.com/MichaelIsaza) |
+| Santiago Galindo | UI/UX Developer | [@SANTIAGO-HERNANDEZ-1089](https://github.com/SANTIAGO-HERNANDEZ-1089) |
+| Cristians Marmolejo | Game Logic Developer | [@CristiansMarmolejo2412](https://github.com/CristiansMarmolejo2412) |
+| Samuel León | QA & Persistence | [@David-Leon1089](https://github.com/David-Leon1089) |
+
+Roles reflect each member's primary area of ownership once Flutter development starts, based on the level's architecture (see Architecture Diagram). All members rotate across Git/GitHub, documentation, and diagram tasks — there are no fixed roles for day-to-day work.
 
 ---
 
 ## 🔗 Important Links
 
-- 📂 Repository
-- 📋 Project Board
-- 📚 Project Wiki
+- 📂 [Repository](https://github.com/EscapeRoomLevel3/scapeRoom_Level3)
+- 📋 [Project Board (Jira - SCAP)](https://juanmontoya8109.atlassian.net/browse/SCAP)
+- 📚 Project Wiki (this page)
 
 ---
 
 ## 📌 Project Status
- In development.The project is currently focused on the implementation of the game's levels, gameplay mechanics, puzzle systems, inventory management, and progression logic.
+In development. Currently focused on environment setup, documentation, and diagram design (architecture, components, class, deployment, and activity diagrams) before starting Flutter implementation.
 
