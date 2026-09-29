@@ -107,15 +107,13 @@ The server shows *"SISTEMA RESTAURADO", the player receives **Key 3*, progress i
 | Cristians Marmolejo | Game Logic Developer | [@CristiansMarmolejo2412](https://github.com/CristiansMarmolejo2412) |
 | Samuel León | QA & Persistence | [@David-Leon1089](https://github.com/David-Leon1089) |
 
-Roles reflect each member's primary area of ownership once Flutter development starts, based on the level's architecture (see Architecture Diagram). All members rotate across Git/GitHub, documentation, and diagram tasks — there are no fixed roles for day-to-day work.
-
 ---
 
 ## 🔗 Important Links
 
 - 📂 [Repository](https://github.com/EscapeRoomLevel3/scapeRoom_Level3)
 - 📋 [Project Board (Jira - SCAP)](https://juanmontoya8109.atlassian.net/browse/SCAP)
-- 📚 Project Wiki (this page)
+- 📚 Project Wiki (https://github.com/EscapeRoomLevel3/scapeRoom_Level3.wiki.git)
 
 ---
 
