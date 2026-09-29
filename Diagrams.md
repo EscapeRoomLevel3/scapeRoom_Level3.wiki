@@ -21,7 +21,7 @@ Shows the main functional modules of the app and their interactions.
 
 *Owner: Cristians Marmolejo*
 
-<!-- Paste your image here -->
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/fc4a0d3b-d5f1-430c-8d8b-b3be0cc2ffdb" />
 
 ---
 
