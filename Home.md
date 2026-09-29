@@ -13,35 +13,22 @@ This repository covers *Level 3 only*: restoring the facility's server system.
 
 ## 🎯 General Objective
 
-To develop an interactive game that provides a progressive and engaging gameplay experience through exploration, puzzle solving, object interaction, inventory management, and level progression.The system is designed to maintain the player's progress and ensure that each level is completed according to the conditions established by the game's logic.
+To implement Level 3 ("The Servers") as a single-room, top-down puzzle experience: the player explores the room, finds three cables, deduces their correct order through two combined clues, and restores the server to obtain Key 3 and unlock Level 4.
 
 ---
 
 ## 📍 Scope
 
-The game will allow:
+This level includes:
 
-- Exploration of different environments and game levels.
-
-- Interaction with objects and elements with in each scenario.
-
-- Collection and management of key items.
-
-- Inventory management for collected objects.
-
-- Resolution of puzzles and interactive challenges.
-
-- Validation of actions performed by the player.
-
-- Progressive unlocking of levels.
-
-- Automatic saving of player progress.
-
-- Obtaining keys required to access new areas.
-
-- Feedback for correct and incorrect player actions.
-
-- Implementation of sequential progression between levels.
+- Exploration of a single server room.
+- Interaction with objects: cables, the reset panel, and the note.
+- Reading a short riddle that reveals the correct order (without naming colors).
+- Entering a 3-step sequence in the reset panel.
+- Feedback for correct and incorrect sequence attempts, with unlimited retries.
+- Automatic saving of progress.
+- Obtaining Key 3.
+- Unlocking Level 4.
 
 ---
 
@@ -82,19 +69,28 @@ Level 4
 
 ## 🖥️ Level 3 — The Servers
 
-The third level focuses on restoring the NEXUS-9 server system.
+*Story:* Luna enters a room full of servers. An alarm triggers and the screen shows: "ERROR 404 — CONEXION DEL SERVIDOR INTERRUMPIDA".
 
-The player must:
-- Explore the server room.
-- Find the red, blue, and green cables.
-- Add the cables to the inventory.
-- Consult the connection guide.
-- Connect each cable to the correct port.
-- Execute the correct restart sequence.
-- Restore the server.
-- Obtain Key 3.
-- Save the progress.
-- Unlock Level 4.
+*Objective:* Explore the room, find the 3 cables, deduce the correct connection order, and restore the server.
+
+### Puzzle 1 — Exploration
+Find the 3 hidden cables in the room: red, blue, and green. Each cable is labeled with its function: ENERGIA (red), DATOS (blue), SEGURIDAD (green).
+
+### Puzzle 2 — The riddle
+Approach the note lying on the floor and open it. It reveals a short riddle that gives the correct *order only, without naming colors*:
+
+> "Primero despierta la chispa que da vida, luego viaja la información escondida, y al final se cierra la puerta protegida."
+
+The player must combine this order (Energy → Data → Security) with the cable name labels from Puzzle 1 to deduce the final sequence.
+
+### Puzzle 3 — Reset sequence
+*Correct solution: Red → Blue → Green* (Energy → Data → Security).
+
+- If incorrect: red X icon + "SECUENCIA INCORRECTA" message. No attempt limit — the player can retry immediately.
+- If correct: green checkmark + "CORRECTO" message (~3 seconds), then the room transitions to the final state.
+
+### Resolution
+The server shows *"SISTEMA RESTAURADO", the player receives **Key 3*, progress is autosaved, and Level 4 is unlocked.
 
 ---
 
