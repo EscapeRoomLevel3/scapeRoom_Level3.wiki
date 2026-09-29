@@ -53,4 +53,4 @@ Shows the full player flow through Level 3, from entering the room to unlocking 
 *Owner: Samuel León*
 
  
-<img width="900" height="600" alt="actividad" src="https://github.com/user-attachments/assets/8e7a92ba-4ed3-4e8d-bba4-6149c8732171" />
+<img width="900" height="900" alt="actividad" src="https://github.com/user-attachments/assets/8e7a92ba-4ed3-4e8d-bba4-6149c8732171" />
