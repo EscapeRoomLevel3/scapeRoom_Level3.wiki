@@ -41,8 +41,6 @@ The game will allow:
 
 - Implementation of sequential progression between levels.
 
-- Documentation of game requirements and user stories.
-
 ---
 
 ## 🧠 Development Methodology
