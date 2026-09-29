@@ -4,7 +4,7 @@ This page contains the technical diagrams for Level 3, covering the app's struct
 
 ---
 
-## 🏗️ General Architecture Diagram
+## 🏗️ Architecture Diagram
 
 Shows the high-level layers of the Flutter app (Integration, UI, Game Logic, Persistence, Assets) and how they connect.
 
