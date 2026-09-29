@@ -6,4 +6,4 @@
 ---
 
 ### ✨ Summary
-### 📌 [Short User Stories](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories)
+### 📌 [Short User Stories](https://github.com/EscapeRoomLevel3/scapeRoom_Level3/wiki/Stories-User)
