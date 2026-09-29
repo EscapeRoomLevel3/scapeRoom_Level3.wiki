@@ -1,4 +1,4 @@
-# 🖥️ USER STORIES – LEVEL 3: THE SERVERS
+# 🖥️ LEVEL 3: THE SERVERS
 
 |ID|Name |Description|
 |--|-----|-----------|
