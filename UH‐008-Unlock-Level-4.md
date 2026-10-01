@@ -3,8 +3,8 @@
 | Identifier | HU-008 |
 |------|-------------------------------------------------------|
 |Name | Registration |
-|Description | As a patient, I want to register in the system to securely access the platform's services. |
-| Acceptance Criteria |  - The system must allow the entry of required personal data (first and last names, email, phone number, date of birth, document type, document number, department of residence, city/municipality of residence, password, confirm password). <br> - The email address must be unique and validated. <br> - The password must meet minimum security requirements (minimum 6 characters),It must include a combination of numbers, letters, and special characters.. <br> - The user must confirm the password. <br> - The system must allow password recovery via email. <br> - Registration with empty fields should not be allowed.|
+|Description | As a player, I want to unlock level 4 after completing the server level, so I can continue my escape from NEXUS-9. |
+| Acceptance Criteria | - The game should unlock Level 4 when the player has completed Level 3.<br>- The game should base the unlocking of Level 4 on a verifiable persisted state (for example, "Key 3" or a completion flag).<br>- When reopening the app, the game should keep Level 4 unlocked if Level 3 was completed.<br>- The game should prevent the player from accessing Level 4 if Level 3 isn't completed.<br>- The game should show the unlock with a progress UI consistent with the rest of the levels. |
 | Mockups | |
 | Author | [@SANTIAGO-HERNANDEZ-1089](https://github.com/SANTIAGO-HERNANDEZ-1089)|
 
