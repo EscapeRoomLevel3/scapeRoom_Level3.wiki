@@ -1,6 +1,6 @@
 # UH-005 Connect Cables in Sequence
 
-| Identifier | HU-001 |
+| Identifier | HU-005 |
 |------|-------------------------------------------------------|
 |Name | Registration |
 |Description | As a player, I want to press the colored buttons on the reset panel in the correct order, so I can properly restart the server systems. |
