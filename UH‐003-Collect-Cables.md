@@ -1,6 +1,6 @@
 # UH-003 Collet Cables
 
-| Identifier | HU-001 |
+| Identifier | HU-003 |
 |------|-------------------------------------------------------|
 |Name | Collect Cables |
 |Description | As a player, I want to find and pick up the red, blue, and green cables by touching them in the room, so that they are marked as found and ready to restore the server. |
