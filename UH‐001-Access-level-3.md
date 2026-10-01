@@ -3,8 +3,8 @@
 | Identifier | HU-001 |
 |------|-------------------------------------------------------|
 |Name | Registration |
-|Description | Como jugador, quiero acceder al Nivel 3 tras completar el Nivel 2 y obtener la Llave 2, para poder continuar la historia de NEXUS-9 correctamente. |
-| Acceptance Criteria | - El juego debe permitir entrar al Nivel 3 solo si el estado persistido indica que el jugador completó el Nivel 2.<br>- El juego debe verificar que el estado persistido contiene “Llave 2” disponible antes de mostrar el acceso a Nivel 3.<br>- El juego debe mostrar una pantalla o mensaje de bloqueo del Nivel 3 si la Llave 2 no está disponible.<br>- El juego debe mantener el estado de bloqueo al reabrir la aplicación.<br>- El juego debe habilitar el acceso al Nivel 3 inmediatamente después de confirmar la obtención de “Llave 2” y la finalización del Nivel 2. |
+|Description | As a player, I want to access Level 3 after completing Level 2 and getting Key 2, so I can continue the NEXUS-9 story properly. |
+| Acceptance Criteria | - The game should only allow entering Level 3 if the saved state shows that the player completed Level 2.<br>- The game should check that the saved state has “Key 2” available before showing access to Level 3.<br>- The game should display a screen or message blocking Level 3 if Key 2 isn’t available.<br>- The game should keep the locked state when reopening the app.<br>- The game should enable access to Level 3 immediately after confirming that “Key 2” has been obtained and Level 2 is completed. |
 | Mockups | |
 | Author | [@SANTIAGO-HERNANDEZ-1089](https://github.com/SANTIAGO-HERNANDEZ-1089)|
 
