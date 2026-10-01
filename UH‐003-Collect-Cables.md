@@ -3,8 +3,8 @@
 | Identifier | HU-001 |
 |------|-------------------------------------------------------|
 |Name | Registration |
-|Description | As a patient, I want to register in the system to securely access the platform's services. |
-| Acceptance Criteria |  - The system must allow the entry of required personal data (first and last names, email, phone number, date of birth, document type, document number, department of residence, city/municipality of residence, password, confirm password). <br> - The email address must be unique and validated. <br> - The password must meet minimum security requirements (minimum 6 characters),It must include a combination of numbers, letters, and special characters.. <br> - The user must confirm the password. <br> - The system must allow password recovery via email. <br> - Registration with empty fields should not be allowed.|
+|Description | As a player, I want to find and pick up the red, blue, and green cables by touching them in the room, so that they are marked as found and ready to restore the server. |
+| Acceptance Criteria | - The game should show 3 different interactive wires: red, blue, and green.<br>- The game should mark each wire as “collected” when interacted with correctly.<br>- The game should prevent a wire that’s already collected from being counted as new again.<br>- The game should reflect the collected wire status in a UI element (HUD or equivalent panel).<br>- The game should keep the collected wire status when autosave is activated. |
 | Mockups | |
 | Author | [@SANTIAGO-HERNANDEZ-1089](https://github.com/SANTIAGO-HERNANDEZ-1089)|
 
