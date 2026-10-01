@@ -4,7 +4,7 @@
 |------|-------------------------------------------------------|
 |Name | Registration |
 |Description | As a patient, I want to register in the system to securely access the platform's services. |
-| Acceptance Criteria |  - The system must allow the entry of required personal data (first and last names, email, phone number, date of birth, document type, document number, department of residence, city/municipality of residence, password, confirm password). <br> - The email address must be unique and validated. <br> - The password must meet minimum security requirements (minimum 6 characters),It must include a combination of numbers, letters, and special characters.. <br> - The user must confirm the password. <br> - The system must allow password recovery via email. <br> - Registration with empty fields should not be allowed.|
+| Acceptance Criteria | - El juego debe permitir entrar al Nivel 3 solo si el estado persistido indica que el jugador completó el Nivel 2.<br>- El juego debe verificar que el estado persistido contiene “Llave 2” disponible antes de mostrar el acceso a Nivel 3.<br>- El juego debe mostrar una pantalla o mensaje de bloqueo del Nivel 3 si la Llave 2 no está disponible.<br>- El juego debe mantener el estado de bloqueo al reabrir la aplicación.<br>- El juego debe habilitar el acceso al Nivel 3 inmediatamente después de confirmar la obtención de “Llave 2” y la finalización del Nivel 2. |
 | Mockups | |
 | Author | [@SANTIAGO-HERNANDEZ-1089](https://github.com/SANTIAGO-HERNANDEZ-1089)|
 
